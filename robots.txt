@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /capture
+Disallow: /upload
+Disallow: /review
+Disallow: /editor
+Disallow: /preview
+Sitemap: https://bearbooth.app/sitemap.xml
